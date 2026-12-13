@@ -1,0 +1,7 @@
+# ResolveAI Docker Compose
+# Infrastructure services (PostgreSQL, MinIO, Redis, Kafka, Prometheus, Grafana)
+# will be added progressively as each module requires them.
+
+name: resolveai
+
+services: {}
