@@ -18,7 +18,7 @@
 ### Phase 1: Project Foundation (10 days | Days 1–10)
 - [x] **Module 01**: Project planning and requirements (1d) — *Completed (Day 1)*
 - [x] **Module 02**: Development environment setup (2d) — *Monorepo initialized & tools installed*
-- [ ] **Module 03**: Spring Boot backend architecture (2d)
+- [x] **Module 03**: Spring Boot backend architecture (2d) — *Completed*
 - [ ] **Module 04**: PostgreSQL and database design (3d)
 - [ ] **Module 05**: React frontend foundation (2d)
 

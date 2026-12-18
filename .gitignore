@@ -8,6 +8,7 @@
 
 # Java / Maven
 target/
+*.class
 .mvn/wrapper/maven-wrapper.jar
 *.log
 
